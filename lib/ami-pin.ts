@@ -18,8 +18,9 @@
 export const PINNED_AMI_REGION = "eu-west-1";
 
 /**
- * AL2023, kernel 6.1, arm64, eu-west-1: `al2023-ami-2023.12.20261109.0`,
- * taken from a fresh `npm run check:ami` on 2026-11-12 (0.1.6). Previous pins:
+ * AL2023, kernel 6.1, arm64, eu-west-1: `al2023-ami-2023.12.20261211.0`,
+ * taken from a fresh `npm run check:ami` on 2026-12-12 (0.1.7). Previous pins:
+ * `ami-05722456813fabe7c` (`al2023-ami-2023.12.20261109.0`, 0.1.6),
  * `ami-0e942ce8509bb33b6` (`al2023-ami-2023.12.20261016.0`, 0.1.5),
  * `ami-06f589fd2af7a9fc7` (`al2023-ami-2023.12.20260918.0`, 0.1.2) and
  * `ami-0390cc9c657024910`, the image the production VM had run since 2026-07-07,
@@ -31,7 +32,7 @@ export const PINNED_AMI_REGION = "eu-west-1";
  * announced act, never a side effect. Take the id from a FRESH `check:ami` —
  * Amazon has republished within a day.
  */
-export const PINNED_AMI_ID = "ami-05722456813fabe7c";
+export const PINNED_AMI_ID = "ami-0ae12f54f30666005";
 
 /**
  * The SSM public parameter the pin is measured against. It MUST stay the same
